@@ -1,0 +1,13 @@
+[
+  {
+    "courseId": "2",
+    "courseName": "DLD",
+    "creditHours": 3,
+    "instructorName": "Aimen Sajjad",
+    "semester": 3,
+    "enrolledStudents": [
+      "STU001"
+    ],
+    "createdAt": "2026-06-18T07:59:54.397Z"
+  }
+]

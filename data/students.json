@@ -1,0 +1,19 @@
+[
+  {
+    "studentId": "STU001",
+    "firstName": "Rehan",
+    "lastName": "Amjad",
+    "gender": "M",
+    "age": 21,
+    "email": "rehan123@gmail.com",
+    "phone": "03138511289",
+    "department": "SE",
+    "semester": 5,
+    "cgpa": 0,
+    "courses": [
+      "2"
+    ],
+    "attendancePercentage": 0,
+    "createdAt": "2026-06-18T07:58:35.561Z"
+  }
+]

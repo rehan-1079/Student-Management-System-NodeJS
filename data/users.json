@@ -1,0 +1,16 @@
+[
+  {
+    "userId": "U001",
+    "username": "admin",
+    "password": "admin1",
+    "role": "Admin"
+  },
+  {
+    "userId": "11",
+    "username": "Wahab",
+    "password": "11",
+    "role": "Teacher",
+    "studentId": null,
+    "createdAt": "2026-06-18T08:49:10.983Z"
+  }
+]

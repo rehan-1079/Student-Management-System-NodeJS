@@ -1,0 +1,134 @@
+[
+  {
+    "logId": "LOG1781769476537",
+    "action": "User Login",
+    "description": "admin logged into system",
+    "timestamp": "2026-06-18T07:57:56.538Z"
+  },
+  {
+    "logId": "LOG1781769515565",
+    "action": "Student Added",
+    "description": "Student STU001 added successfully",
+    "timestamp": "2026-06-18T07:58:35.565Z"
+  },
+  {
+    "logId": "LOG1781769566092",
+    "action": "Student Updated",
+    "description": "Student STU001 updated successfully",
+    "timestamp": "2026-06-18T07:59:26.092Z"
+  },
+  {
+    "logId": "LOG1781769594398",
+    "action": "Course Added",
+    "description": "Course 2 added successfully",
+    "timestamp": "2026-06-18T07:59:54.398Z"
+  },
+  {
+    "logId": "LOG1781769879174",
+    "action": "User Login",
+    "description": "admin logged into system",
+    "timestamp": "2026-06-18T08:04:39.174Z"
+  },
+  {
+    "logId": "LOG1781769970881",
+    "action": "User Login",
+    "description": "admin logged into system",
+    "timestamp": "2026-06-18T08:06:10.881Z"
+  },
+  {
+    "logId": "LOG1781770004272",
+    "action": "Backup Created",
+    "description": "System backup created successfully",
+    "timestamp": "2026-06-18T08:06:44.272Z"
+  },
+  {
+    "logId": "LOG1781770025912",
+    "action": "Backup Restored",
+    "description": "attendance_1781770004244.json restored successfully",
+    "timestamp": "2026-06-18T08:07:05.912Z"
+  },
+  {
+    "logId": "LOG1781770076038",
+    "action": "Password Changed",
+    "description": "admin changed account password",
+    "timestamp": "2026-06-18T08:07:56.038Z"
+  },
+  {
+    "logId": "LOG1781770083008",
+    "action": "Transcript Viewed",
+    "description": "Transcript viewed for STU001",
+    "timestamp": "2026-06-18T08:08:03.008Z"
+  },
+  {
+    "logId": "LOG1781770090828",
+    "action": "Dashboard Viewed",
+    "description": "Administrator viewed dashboard",
+    "timestamp": "2026-06-18T08:08:10.828Z"
+  },
+  {
+    "logId": "LOG1781770106372",
+    "action": "Report Exported",
+    "description": "Student Statistics Report exported",
+    "timestamp": "2026-06-18T08:08:26.372Z"
+  },
+  {
+    "logId": "LOG1781770112082",
+    "action": "Report Exported",
+    "description": "Student Statistics Report exported",
+    "timestamp": "2026-06-18T08:08:32.082Z"
+  },
+  {
+    "logId": "LOG1781772354113",
+    "action": "User Login",
+    "description": "admin logged into system",
+    "timestamp": "2026-06-18T08:45:54.116Z"
+  },
+  {
+    "logId": "LOG1781772359347",
+    "action": "User Report Viewed",
+    "description": "Administrator viewed user statistics report",
+    "timestamp": "2026-06-18T08:45:59.347Z"
+  },
+  {
+    "logId": "LOG1781772539811",
+    "action": "User Login",
+    "description": "admin logged into system",
+    "timestamp": "2026-06-18T08:48:59.811Z"
+  },
+  {
+    "logId": "LOG1781772550986",
+    "action": "User Added",
+    "description": "User Wahab created",
+    "timestamp": "2026-06-18T08:49:10.986Z"
+  },
+  {
+    "logId": "LOG1781772561970",
+    "action": "User Login",
+    "description": "Wahab logged into system",
+    "timestamp": "2026-06-18T08:49:21.970Z"
+  },
+  {
+    "logId": "LOG1781773450747",
+    "action": "User Login",
+    "description": "admin logged into system",
+    "timestamp": "2026-06-18T09:04:10.747Z"
+  },
+  {
+    "logId": "LOG1781773457613",
+    "action": "User Report Viewed",
+    "description": "Administrator viewed user statistics report",
+    "timestamp": "2026-06-18T09:04:17.613Z"
+  },
+  {
+    "logId": "LOG1781773468589",
+    "action": "User Login",
+    "description": "Wahab logged into system",
+    "timestamp": "2026-06-18T09:04:28.589Z"
+  },
+  {
+    "logId": "LOG1781773498045",
+    "action": "User Login",
+    "description": "admin logged into system",
+    "timestamp": "2026-06-18T09:04:58.045Z"
+  }
+]

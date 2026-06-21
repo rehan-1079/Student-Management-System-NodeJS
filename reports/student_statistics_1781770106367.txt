@@ -1,0 +1,7 @@
+Student Statistics Report
+=========================
+
+Total Students : 1
+Male Students  : 0
+Female Students: 0
+Average CGPA   : 0.00
